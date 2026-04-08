@@ -1,0 +1,29 @@
+{
+  "timestamp": "2026-02-21T06:44:16.946333",
+  "case_id": "UAE-CASE-0001",
+  "success": true,
+  "raw_paragraphs_count": 10,
+  "unique_paragraphs_count": 10,
+  "boilerplate_removed_count": 0,
+  "chunks_created": 10,
+  "documents_processed": 1,
+  "embedding_model_used": "SentenceTransformers: paraphrase-multilingual-MiniLM-L12-v2",
+  "time_parse_ms": 234,
+  "time_embed_ms": 5508,
+  "time_total_ms": 5771,
+  "pdf_analysis": [
+    {
+      "page_count": 10,
+      "total_chars": 22456,
+      "arabic_ratio": 1.0,
+      "reversed_detected": false,
+      "raw_paragraphs": 10,
+      "unique_paragraphs": 10,
+      "boilerplate_removed": 0,
+      "sections_found": [],
+      "time_parse_ms": 234,
+      "quality": "good",
+      "filename": "case_01_نزاع_إيجار.pdf"
+    }
+  ]
+}

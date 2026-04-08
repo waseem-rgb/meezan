@@ -1,0 +1,33 @@
+{
+  "timestamp": "2026-02-21T06:44:22.133170",
+  "case_id": "UAE-CASE-0019",
+  "success": true,
+  "raw_paragraphs_count": 2,
+  "unique_paragraphs_count": 2,
+  "boilerplate_removed_count": 0,
+  "chunks_created": 2,
+  "documents_processed": 1,
+  "embedding_model_used": "SentenceTransformers: paraphrase-multilingual-MiniLM-L12-v2",
+  "time_parse_ms": 31,
+  "time_embed_ms": 155,
+  "time_total_ms": 189,
+  "pdf_analysis": [
+    {
+      "page_count": 2,
+      "total_chars": 3060,
+      "arabic_ratio": 1.0,
+      "reversed_detected": false,
+      "raw_paragraphs": 2,
+      "unique_paragraphs": 2,
+      "boilerplate_removed": 0,
+      "sections_found": [
+        "parties",
+        "case_info",
+        "exhibits"
+      ],
+      "time_parse_ms": 31,
+      "quality": "good",
+      "filename": "UAE-CASE-0019.pdf"
+    }
+  ]
+}

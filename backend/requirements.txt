@@ -1,0 +1,39 @@
+# Meezan Backend Dependencies
+
+# Web Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# Vector Database
+chromadb==0.4.22
+
+# OpenAI
+openai==1.12.0
+
+# Local Embeddings Fallback
+sentence-transformers==2.3.1
+
+# PDF Processing
+pdfplumber==0.10.3
+PyMuPDF==1.23.8
+reportlab==4.0.9
+arabic-reshaper==3.0.0
+python-bidi==0.4.2
+
+# OCR (optional)
+# ocrmypdf==16.0.0  # Install separately if needed: pip install ocrmypdf
+
+# Utilities
+python-dotenv==1.0.0
+pydantic==2.6.0
+httpx==0.26.0
+
+# Pin numpy for chromadb compatibility
+numpy<2.0.0
+
+# Testing
+pytest==7.4.4
+pytest-asyncio==0.23.4
+
+# Arabic NLP

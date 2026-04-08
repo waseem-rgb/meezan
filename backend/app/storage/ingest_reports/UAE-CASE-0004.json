@@ -1,0 +1,29 @@
+{
+  "timestamp": "2026-02-21T06:44:19.322420",
+  "case_id": "UAE-CASE-0004",
+  "success": true,
+  "raw_paragraphs_count": 10,
+  "unique_paragraphs_count": 10,
+  "boilerplate_removed_count": 0,
+  "chunks_created": 10,
+  "documents_processed": 1,
+  "embedding_model_used": "SentenceTransformers: paraphrase-multilingual-MiniLM-L12-v2",
+  "time_parse_ms": 219,
+  "time_embed_ms": 509,
+  "time_total_ms": 756,
+  "pdf_analysis": [
+    {
+      "page_count": 10,
+      "total_chars": 22471,
+      "arabic_ratio": 1.0,
+      "reversed_detected": false,
+      "raw_paragraphs": 10,
+      "unique_paragraphs": 10,
+      "boilerplate_removed": 0,
+      "sections_found": [],
+      "time_parse_ms": 219,
+      "quality": "good",
+      "filename": "case_04_نزاع_عمل.pdf"
+    }
+  ]
+}
